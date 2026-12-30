@@ -1,0 +1,301 @@
+roll_no,name,course
+R0001,Student 1,BSc
+R0002,Student 2, BCA 
+R0003,Student 3, BSc 
+R0004,Student 4,BBA
+R0005,Student 5,BBA
+R0006,Student 6,BCA
+R0007,Student 7,BBA
+R0008,Student 8,bsc
+R0009,Student 9, BCA 
+R0010,Student 10,bba
+R0011,Student 11,bba
+R0012,Student 12,bca
+R0013,Student 13,bba
+R0014,Student 14,bsc
+R0015,Student 15,BBA
+R0016,Student 16,BSc
+R0017,Student 17, BSc 
+R0018,Student 18, BBA 
+R0019,Student 19,BBA
+R0020,Student 20,bca
+R0021,Student 21, BCA 
+R0022,Student 22,BBA
+R0023,Student 23,bba
+R0024,Student 24,BSc
+R0025,Student 25,BBA
+R0026,Student 26,BSc
+R0027,Student 27,bsc
+R0028,Student 28,bba
+R0029,Student 29,bsc
+R0030,Student 30,bba
+R0031,Student 31, BSc 
+R0032,Student 32,BBA
+R0033,Student 33,BBA
+R0034,Student 34,bsc
+R0035,Student 35,BSc
+R0036,Student 36, BCA 
+R0037,Student 37,bsc
+R0038,Student 38, BSc 
+R0039,Student 39, BSc 
+R0040,Student 40,BBA
+R0041,Student 41,BBA
+R0042,Student 42,BCA
+R0043,Student 43,BSc
+R0044,Student 44,bsc
+R0045,Student 45,bsc
+R0046,Student 46, BBA 
+R0047,Student 47, BCA 
+R0048,Student 48, BSc 
+R0049,Student 49,BCA
+R0050,Student 50,bsc
+R0051,Student 51,bca
+R0052,Student 52,bca
+R0053,Student 53, BCA 
+R0054,Student 54,BCA
+R0055,Student 55,bsc
+R0056,Student 56,BCA
+R0057,Student 57,bba
+R0058,Student 58,BBA
+R0059,Student 59, BSc 
+R0060,Student 60,bca
+R0061,Student 61, BSc 
+R0062,Student 62, BBA 
+R0063,Student 63, BBA 
+R0064,Student 64, BSc 
+R0065,Student 65, BSc 
+R0066,Student 66,BBA
+R0067,Student 67,BBA
+R0068,Student 68,bba
+R0069,Student 69,bsc
+R0070,Student 70,bca
+R0071,Student 71, BSc 
+R0072,Student 72, BBA 
+R0073,Student 73,BSc
+R0074,Student 74, BBA 
+R0075,Student 75,BCA
+R0076,Student 76,bba
+R0077,Student 77,BBA
+R0078,Student 78,BCA
+R0079,Student 79, BSc 
+R0080,Student 80,BSc
+R0081,Student 81, BSc 
+R0082,Student 82,bba
+R0083,Student 83,bba
+R0084,Student 84, BSc 
+R0085,Student 85, BBA 
+R0086,Student 86, BBA 
+R0087,Student 87,bba
+R0088,Student 88,bca
+R0089,Student 89,BCA
+R0090,Student 90, BBA 
+R0091,Student 91,BBA
+R0092,Student 92,BSc
+R0093,Student 93,BBA
+R0094,Student 94, BSc 
+R0095,Student 95,bsc
+R0096,Student 96,bba
+R0097,Student 97,BCA
+R0098,Student 98, BBA 
+R0099,Student 99,BCA
+R0100,Student 100,bca
+R0101,Student 101,bsc
+R0102,Student 102,bca
+R0103,Student 103,bsc
+R0104,Student 104, BBA 
+R0105,Student 105,bsc
+R0106,Student 106,bba
+R0107,Student 107, BSc 
+R0108,Student 108,bba
+R0109,Student 109, BCA 
+R0110,Student 110, BSc 
+R0111,Student 111,BBA
+R0112,Student 112,bsc
+R0113,Student 113,bsc
+R0114,Student 114,BCA
+R0115,Student 115, BSc 
+R0116,Student 116,BBA
+R0117,Student 117,bsc
+R0118,Student 118, BCA 
+R0119,Student 119,BCA
+R0120,Student 120,BBA
+R0121,Student 121,bba
+R0122,Student 122,bsc
+R0123,Student 123, BSc 
+R0124,Student 124,BSc
+R0125,Student 125, BSc 
+R0126,Student 126,bba
+R0127,Student 127, BCA 
+R0128,Student 128,bca
+R0129,Student 129,bsc
+R0130,Student 130,BCA
+R0131,Student 131, BBA 
+R0132,Student 132, BCA 
+R0133,Student 133,bsc
+R0134,Student 134,BCA
+R0135,Student 135,BSc
+R0136,Student 136, BBA 
+R0137,Student 137, BSc 
+R0138,Student 138, BCA 
+R0139,Student 139,bsc
+R0140,Student 140,BCA
+R0141,Student 141,BSc
+R0142,Student 142, BCA 
+R0143,Student 143, BSc 
+R0144,Student 144,bsc
+R0145,Student 145, BSc 
+R0146,Student 146,BCA
+R0147,Student 147, BBA 
+R0148,Student 148,bsc
+R0149,Student 149,BSc
+R0150,Student 150, BSc 
+R0151,Student 151,BSc
+R0152,Student 152,BCA
+R0153,Student 153, BSc 
+R0154,Student 154,BCA
+R0155,Student 155,BCA
+R0156,Student 156,bca
+R0157,Student 157, BCA 
+R0158,Student 158, BCA 
+R0159,Student 159,bsc
+R0160,Student 160,bsc
+R0161,Student 161, BCA 
+R0162,Student 162, BSc 
+R0163,Student 163, BBA 
+R0164,Student 164,BCA
+R0165,Student 165,bca
+R0166,Student 166, BCA 
+R0167,Student 167,bca
+R0168,Student 168, BSc 
+R0169,Student 169, BSc 
+R0170,Student 170,BCA
+R0171,Student 171, BBA 
+R0172,Student 172,bsc
+R0173,Student 173,bba
+R0174,Student 174,bca
+R0175,Student 175,bsc
+R0176,Student 176, BBA 
+R0177,Student 177,bca
+R0178,Student 178,BCA
+R0179,Student 179,bsc
+R0180,Student 180, BBA 
+R0181,Student 181, BBA 
+R0182,Student 182,BBA
+R0183,Student 183, BCA 
+R0184,Student 184,bsc
+R0185,Student 185, BSc 
+R0186,Student 186, BBA 
+R0187,Student 187,BCA
+R0188,Student 188, BBA 
+R0189,Student 189,BBA
+R0190,Student 190,BBA
+R0191,Student 191,bba
+R0192,Student 192, BCA 
+R0193,Student 193, BBA 
+R0194,Student 194,BCA
+R0195,Student 195,BCA
+R0196,Student 196,BSc
+R0197,Student 197, BBA 
+R0198,Student 198, BCA 
+R0199,Student 199,bba
+R0200,Student 200,bsc
+R0201,Student 201,bsc
+R0202,Student 202,BSc
+R0203,Student 203,bba
+R0204,Student 204, BSc 
+R0205,Student 205,BSc
+R0206,Student 206,BBA
+R0207,Student 207, BSc 
+R0208,Student 208, BBA 
+R0209,Student 209,bsc
+R0210,Student 210, BCA 
+R0211,Student 211,BSc
+R0212,Student 212,bca
+R0213,Student 213,bsc
+R0214,Student 214,BSc
+R0215,Student 215, BSc 
+R0216,Student 216, BCA 
+R0217,Student 217,BSc
+R0218,Student 218,bsc
+R0219,Student 219,BBA
+R0220,Student 220,BBA
+R0221,Student 221,bca
+R0222,Student 222,bsc
+R0223,Student 223,BSc
+R0224,Student 224,bsc
+R0225,Student 225,bsc
+R0226,Student 226,bsc
+R0227,Student 227,BSc
+R0228,Student 228,bba
+R0229,Student 229, BCA 
+R0230,Student 230,bca
+R0231,Student 231,BCA
+R0232,Student 232,BSc
+R0233,Student 233,bba
+R0234,Student 234, BCA 
+R0235,Student 235,BCA
+R0236,Student 236, BSc 
+R0237,Student 237, BBA 
+R0238,Student 238,bca
+R0239,Student 239, BCA 
+R0240,Student 240,BBA
+R0241,Student 241,BCA
+R0242,Student 242,bba
+R0243,Student 243,bsc
+R0244,Student 244,BSc
+R0245,Student 245, BCA 
+R0246,Student 246,bba
+R0247,Student 247,bsc
+R0248,Student 248,BCA
+R0249,Student 249, BCA 
+R0250,Student 250,bba
+R0251,Student 251,BSc
+R0252,Student 252, BBA 
+R0253,Student 253, BBA 
+R0254,Student 254, BCA 
+R0255,Student 255,bsc
+R0256,Student 256, BCA 
+R0257,Student 257,bca
+R0258,Student 258,bba
+R0259,Student 259,bca
+R0260,Student 260,BCA
+R0261,Student 261, BBA 
+R0262,Student 262,BCA
+R0263,Student 263,bba
+R0264,Student 264, BSc 
+R0265,Student 265,bca
+R0266,Student 266,bca
+R0267,Student 267,BCA
+R0268,Student 268, BCA 
+R0269,Student 269, BBA 
+R0270,Student 270,bca
+R0271,Student 271,bsc
+R0272,Student 272,BCA
+R0273,Student 273, BCA 
+R0274,Student 274,bca
+R0275,Student 275, BSc 
+R0276,Student 276,BBA
+R0277,Student 277,bsc
+R0278,Student 278,bba
+R0279,Student 279,BBA
+R0280,Student 280,bca
+R0281,Student 281, BBA 
+R0282,Student 282,BSc
+R0283,Student 283,BCA
+R0284,Student 284, BSc 
+R0285,Student 285, BCA 
+R0286,Student 286,BSc
+R0287,Student 287,BSc
+R0288,Student 288, BCA 
+R0289,Student 289,bca
+R0290,Student 290, BCA 
+R0291,Student 291,bca
+R0292,Student 292,BSc
+R0293,Student 293,bsc
+R0294,Student 294,BCA
+R0295,Student 295, BBA 
+R0296,Student 296,BSc
+R0297,Student 297,BBA
+R0298,Student 298,BBA
+R0299,Student 299,BBA
+R0300,Student 300,bsc
